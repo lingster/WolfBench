@@ -50,9 +50,10 @@ def probe_server(api_base: str) -> dict:
 
 
 def build_config(name: str, model: str, api_base: str, n_ctx: int, slots: int,
-                 timeout_sec: int, temperature: float, max_output: int) -> dict:
+                 timeout_sec: int, temperature: float, max_output: int,
+                 extra_body: dict | None = None) -> dict:
     """Build the Harbor job config dict (local Docker, Terminus-2)."""
-    return {
+    cfg = {
         "jobs_dir": f"jobs/{name}",
         "orchestrator": {
             "type": "local",
@@ -79,6 +80,9 @@ def build_config(name: str, model: str, api_base: str, n_ctx: int, slots: int,
         }],
         "datasets": [{"name": "terminal-bench", "version": "2.0", "registry": {}}],
     }
+    if extra_body:  # e.g. {"chat_template_kwargs": {"reasoning_effort": "none"}}
+        cfg["agents"][0]["kwargs"]["llm_kwargs"] = {"extra_body": extra_body}
+    return cfg
 
 
 def parse_args() -> argparse.Namespace:
@@ -91,6 +95,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--timeout-sec", type=int, default=3600)
     p.add_argument("--temperature", type=float, default=0.7)
     p.add_argument("--max-output", type=int, default=8192)
+    p.add_argument("--extra-body", type=json.loads,
+                   help='JSON merged into every request, e.g. \'{"chat_template_kwargs": {"reasoning_effort": "none"}}\'')
     p.add_argument("--harbor-dir", type=Path, default=HARBOR_DIR)
     return p.parse_args()
 
@@ -109,7 +115,8 @@ def main() -> int:
     slots = args.slots or probed.get("slots") or 1
 
     cfg = build_config(args.name, model, api_base, n_ctx, slots,
-                       args.timeout_sec, args.temperature, args.max_output)
+                       args.timeout_sec, args.temperature, args.max_output,
+                       args.extra_body)
     out = args.harbor_dir / "configs" / f"{args.name}.yaml"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(yaml.safe_dump(cfg, sort_keys=False))

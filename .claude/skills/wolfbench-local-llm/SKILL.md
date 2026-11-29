@@ -50,6 +50,13 @@ It probes the model id, context and slots and writes
 `--slots`, `--timeout-sec` (default 3600), `--temperature` (0.7),
 `--max-output` (8192). Naming convention: `t2-` prefix = Terminus-2.
 
+Extra request fields (thinking mode etc.) go in `--extra-body` as JSON, e.g.
+`--extra-body '{"chat_template_kwargs": {"reasoning_effort": "none"}}'`. It is
+written to `llm_kwargs.extra_body`, which is where the WolfBench collector reads
+the thinking setting from. Check the model's `chat_template.jinja` for which
+keys/values it actually honours (e.g. Inkling-2-Mini maps `"none"` to effort
+0.0, which still reasons a little).
+
 Concurrency must not exceed the server's parallel slots, otherwise requests
 queue and tasks time out unfairly.
 
