@@ -1,0 +1,231 @@
+{
+    "id": "7daf4735-6aa6-406e-81cc-e7dbf5a4d576",
+    "task_name": "qemu-startup",
+    "trial_name": "qemu-startup__fLeRZks",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42/qemu-startup__fLeRZks",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "qemu-startup"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "0f33bbc23fc771ea1ee1cadd076a439733e19bf3ef15bbf2d728bfe948ea44dd",
+    "config": {
+        "task": {
+            "path": "qemu-startup",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "qemu-startup__fLeRZks",
+        "trials_dir": "jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/3090-vllm-inkling2-mini-dspark7",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8081/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 229376,
+                    "max_input_tokens": 221184,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                },
+                "llm_kwargs": {
+                    "extra_body": {
+                        "chat_template_kwargs": {
+                            "reasoning_effort": "none"
+                        }
+                    }
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "670c4295-dd16-4ab1-914a-38e5d74062be"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "3090-vllm-inkling2-mini-dspark7",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 5766222,
+        "n_cache_tokens": 5670400,
+        "n_output_tokens": 92428,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 110,
+            "api_request_times_msec": [
+                1030.4348468780518,
+                2487.48779296875,
+                7531.430006027222,
+                3339.482545852661,
+                3432.088851928711,
+                2934.008836746216,
+                5424.860000610352,
+                2510.4284286499023,
+                4125.736951828003,
+                7884.299993515015,
+                6493.327379226685,
+                12088.592767715454,
+                10003.106355667114,
+                908.3268642425537,
+                10178.240537643433,
+                13624.348878860474,
+                27880.94401359558,
+                1421.7588901519775,
+                9574.214220046997,
+                871.0658550262451,
+                2129.091739654541,
+                1187.798023223877,
+                813.4973049163818,
+                1431.8859577178955,
+                1732.7556610107422,
+                3293.1885719299316,
+                11882.569074630737,
+                1387.1359825134277,
+                1330.1732540130615,
+                1890.3069496154785,
+                14506.948947906494,
+                26423.391103744507,
+                1276.2870788574219,
+                6601.1364459991455,
+                655.4362773895264,
+                1288.9635562896729,
+                764.744758605957,
+                577.2716999053955,
+                577.3003101348877,
+                947.0891952514648,
+                17149.944305419922,
+                750.7312297821045,
+                844.1469669342041,
+                1196.7175006866455,
+                662.5998020172119,
+                1052.1385669708252,
+                1050.23193359375,
+                1491.5602207183838,
+                1373.8210201263428,
+                21886.1985206604,
+                4156.3615798950195,
+                1473.8504886627197,
+                14185.155630111694,
+                1179.6677112579346,
+                1209.5882892608643,
+                1896.8636989593506,
+                17440.407276153564,
+                9566.165685653687,
+                1331.218957901001,
+                1020.2224254608154,
+                8740.585803985596,
+                1765.9070491790771,
+                4347.926139831543,
+                1248.0218410491943,
+                13620.4514503479,
+                730.0071716308594,
+                1116.6179180145264,
+                1294.2914962768555,
+                1920.795202255249,
+                1396.7301845550537,
+                1471.440315246582,
+                932.8017234802246,
+                10654.260873794556,
+                1322.9384422302246,
+                1037.693977355957,
+                2702.672004699707,
+                1307.2004318237305,
+                1156.160593032837,
+                1350.7511615753174,
+                1815.873384475708,
+                1700.0138759613037,
+                1069.2439079284668,
+                805.182933807373,
+                1222.3939895629883,
+                2329.1680812835693,
+                1165.233850479126,
+                1030.8189392089844,
+                19287.76264190674,
+                7760.058164596558,
+                8899.593830108643,
+                1686.6159439086914,
+                1813.4043216705322,
+                1585.2179527282715,
+                2107.2800159454346,
+                1326.6379833221436,
+                1426.487684249878,
+                843.6274528503418,
+                755.1023960113525,
+                851.309061050415,
+                1042.2356128692627,
+                1313.0602836608887,
+                1223.4628200531006,
+                810.0662231445312,
+                928.8525581359863,
+                806.833028793335,
+                2579.6594619750977,
+                1004.1143894195557,
+                952.6832103729248,
+                1446.1925029754639,
+                917.2277450561523
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-11-30T08:26:51.279010Z",
+    "finished_at": "2026-11-30T08:57:58.405355Z",
+    "environment_setup": {
+        "started_at": "2026-11-30T08:26:51.279377Z",
+        "finished_at": "2026-11-30T08:28:52.965541Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-30T08:28:52.965548Z",
+        "finished_at": "2026-11-30T08:28:54.401410Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-30T08:28:54.401437Z",
+        "finished_at": "2026-11-30T08:57:45.826015Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-30T08:57:45.826064Z",
+        "finished_at": "2026-11-30T08:57:47.214316Z"
+    }
+}

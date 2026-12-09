@@ -1,0 +1,219 @@
+{
+    "id": "343de2f2-f00d-4b37-b58b-f18d803e2478",
+    "task_name": "caffe-cifar-10",
+    "trial_name": "caffe-cifar-10__wonbHYB",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42/caffe-cifar-10__wonbHYB",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "caffe-cifar-10"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "69e68a75ace210a7fdbce0d1605c0d530a7b5119791d91c6786f84313b30fc3a",
+    "config": {
+        "task": {
+            "path": "caffe-cifar-10",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "caffe-cifar-10__wonbHYB",
+        "trials_dir": "jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/3090-vllm-inkling2-mini-dspark7",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8081/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 229376,
+                    "max_input_tokens": 221184,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                },
+                "llm_kwargs": {
+                    "extra_body": {
+                        "chat_template_kwargs": {
+                            "reasoning_effort": "none"
+                        }
+                    }
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "670c4295-dd16-4ab1-914a-38e5d74062be"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "3090-vllm-inkling2-mini-dspark7",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1619480,
+        "n_cache_tokens": 1585856,
+        "n_output_tokens": 15772,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 93,
+            "api_request_times_msec": [
+                1335.820198059082,
+                2441.1935806274414,
+                6044.433116912842,
+                847.5744724273682,
+                951.1165618896484,
+                649.0278244018555,
+                805.2010536193848,
+                2741.6934967041016,
+                1429.4347763061523,
+                1319.108009338379,
+                3116.2378787994385,
+                1375.023603439331,
+                1590.226650238037,
+                493.6342239379883,
+                1559.8280429840088,
+                1229.041337966919,
+                453.3817768096924,
+                379.94384765625,
+                715.5494689941406,
+                575.1988887786865,
+                600.400447845459,
+                1827.0561695098877,
+                1128.1700134277344,
+                690.5887126922607,
+                389.44244384765625,
+                348.25873374938965,
+                354.5513153076172,
+                378.0081272125244,
+                341.88175201416016,
+                321.4459419250488,
+                439.4190311431885,
+                396.43049240112305,
+                410.9518527984619,
+                803.9145469665527,
+                1041.3708686828613,
+                388.35930824279785,
+                593.9393043518066,
+                462.6016616821289,
+                707.613468170166,
+                1124.0732669830322,
+                735.5988025665283,
+                669.3358421325684,
+                560.767650604248,
+                1065.5450820922852,
+                790.4181480407715,
+                636.1591815948486,
+                535.9072685241699,
+                1292.3133373260498,
+                795.7160472869873,
+                503.42607498168945,
+                363.2521629333496,
+                363.5601997375488,
+                397.32813835144043,
+                363.5702133178711,
+                1068.1476593017578,
+                709.3219757080078,
+                1359.374761581421,
+                399.4860649108887,
+                348.47521781921387,
+                376.0545253753662,
+                377.1474361419678,
+                363.18325996398926,
+                871.5918064117432,
+                1737.4415397644043,
+                4514.60075378418,
+                420.64666748046875,
+                373.52705001831055,
+                332.899808883667,
+                349.20716285705566,
+                355.67164421081543,
+                352.4203300476074,
+                331.2652111053467,
+                338.5775089263916,
+                356.39309883117676,
+                333.3404064178467,
+                511.8281841278076,
+                523.522138595581,
+                333.75072479248047,
+                725.2280712127686,
+                917.0548915863037,
+                366.9891357421875,
+                349.259614944458,
+                617.4876689910889,
+                917.792797088623,
+                557.1284294128418,
+                581.64381980896,
+                619.5333003997803,
+                719.1100120544434,
+                592.9055213928223,
+                741.3022518157959,
+                844.9227809906006,
+                760.7810497283936,
+                615.2591705322266
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": {
+        "exception_type": "AgentTimeoutError",
+        "exception_message": "Agent execution timed out after 3600.0 seconds",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/terminus_2.py\", line 1580, in run\n    await self._run_agent_loop(\n    ...<4 lines>...\n    )\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/terminus_2.py\", line 1397, in _run_agent_loop\n    timeout_occurred, terminal_output = await self._execute_commands(\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n    )\n    ^\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/terminus_2.py\", line 1214, in _execute_commands\n    await session.send_keys(\n    ...<3 lines>...\n    )\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/tmux_session.py\", line 638, in send_keys\n    await self._send_non_blocking_keys(\n    ...<2 lines>...\n    )\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/tmux_session.py\", line 598, in _send_non_blocking_keys\n    await asyncio.sleep(min_timeout_sec - elapsed_time_sec)\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py\", line 718, in sleep\n    return await future\n           ^^^^^^^^^^^^\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ling/workarea/harbor/src/harbor/trial/trial.py\", line 261, in _execute_agent\n    await asyncio.wait_for(\n    ...<6 lines>...\n    )\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py\", line 506, in wait_for\n    async with timeouts.timeout(timeout):\n               ~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/timeouts.py\", line 116, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ling/workarea/harbor/src/harbor/trial/trial.py\", line 485, in run\n    await self._execute_agent()\n  File \"/home/ling/workarea/harbor/src/harbor/trial/trial.py\", line 270, in _execute_agent\n    raise AgentTimeoutError(\n        f\"Agent execution timed out after {self._agent_timeout_sec} seconds\"\n    ) from e\nharbor.trial.trial.AgentTimeoutError: Agent execution timed out after 3600.0 seconds\n",
+        "occurred_at": "2026-11-30T01:30:48.262234"
+    },
+    "started_at": "2026-11-30T00:30:11.181259Z",
+    "finished_at": "2026-11-30T01:31:23.663783Z",
+    "environment_setup": {
+        "started_at": "2026-11-30T00:30:11.181624Z",
+        "finished_at": "2026-11-30T00:30:36.774539Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-30T00:30:36.774546Z",
+        "finished_at": "2026-11-30T00:30:48.255200Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-30T00:30:48.255229Z",
+        "finished_at": "2026-11-30T01:30:48.261227Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-30T01:30:48.263212Z",
+        "finished_at": "2026-11-30T01:31:11.759442Z"
+    }
+}

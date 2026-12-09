@@ -1,0 +1,40 @@
+{
+    "id": "1020f6d8-0435-4a4d-81b0-064b82e32e9b",
+    "started_at": "2026-10-27T05:51:53.863554",
+    "finished_at": "2026-10-27T07:15:12.084690",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 0,
+        "evals": {
+            "terminus-2__qwen38-ud-q4ks__terminal-bench-sample": {
+                "n_trials": 10,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.5
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "chess-best-move__sLpoCGa",
+                            "polyglot-c-py__oVz5oMW",
+                            "qemu-startup__mkSPx2A",
+                            "qemu-alpine-ssh__7ozVRW2",
+                            "configure-git-webserver__HnwH4Go"
+                        ],
+                        "1.0": [
+                            "sqlite-with-gcov__6u5WthW",
+                            "regex-log__KPstFiS",
+                            "fix-code-vulnerability__LvcuoyE",
+                            "build-cython-ext__GKgtTDa",
+                            "log-summary-date-ranges__uVvL5jX"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}
