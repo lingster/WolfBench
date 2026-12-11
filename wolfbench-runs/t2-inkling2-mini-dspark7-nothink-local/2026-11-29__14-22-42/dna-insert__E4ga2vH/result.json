@@ -1,0 +1,139 @@
+{
+    "id": "b6aeb496-391c-4ebf-9d9c-edbb38942fd3",
+    "task_name": "dna-insert",
+    "trial_name": "dna-insert__E4ga2vH",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42/dna-insert__E4ga2vH",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "dna-insert"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "162cd54836ca70b3a4c62f7fab0e369007f76488213865efdf563b20dceebb15",
+    "config": {
+        "task": {
+            "path": "dna-insert",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "dna-insert__E4ga2vH",
+        "trials_dir": "jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/3090-vllm-inkling2-mini-dspark7",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8081/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 229376,
+                    "max_input_tokens": 221184,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                },
+                "llm_kwargs": {
+                    "extra_body": {
+                        "chat_template_kwargs": {
+                            "reasoning_effort": "none"
+                        }
+                    }
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "670c4295-dd16-4ab1-914a-38e5d74062be"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "3090-vllm-inkling2-mini-dspark7",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 174247,
+        "n_cache_tokens": 157504,
+        "n_output_tokens": 27919,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 18,
+            "api_request_times_msec": [
+                772.0983028411865,
+                1502.9590129852295,
+                1167.780876159668,
+                3103.783130645752,
+                2699.8672485351562,
+                3187.652111053467,
+                2404.859781265259,
+                6137.1870040893555,
+                607254.2154788971,
+                17084.47217941284,
+                2807.0743083953857,
+                1177.915096282959,
+                2831.3255310058594,
+                5960.483074188232,
+                2897.7601528167725,
+                59284.53612327576,
+                1320.772409439087,
+                726.5145778656006
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-01T05:30:47.255887Z",
+    "finished_at": "2026-12-01T05:47:47.523381Z",
+    "environment_setup": {
+        "started_at": "2026-12-01T05:30:47.283119Z",
+        "finished_at": "2026-12-01T05:30:53.711266Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-01T05:30:53.711274Z",
+        "finished_at": "2026-12-01T05:31:08.571776Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-01T05:31:08.571801Z",
+        "finished_at": "2026-12-01T05:47:12.691721Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-01T05:47:12.691765Z",
+        "finished_at": "2026-12-01T05:47:36.462595Z"
+    }
+}

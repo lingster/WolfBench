@@ -1,0 +1,44 @@
+{
+    "id": "6bc768b5-67f8-480d-834d-c3bbf73ec12f",
+    "started_at": "2026-11-29T12:11:23.935931",
+    "finished_at": "2026-11-29T14:22:28.868016",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 1,
+        "evals": {
+            "terminus-2__3090-vllm-inkling2-mini-dspark7__terminal-bench-sample": {
+                "n_trials": 10,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.7
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "chess-best-move__wtcpwY7",
+                            "sqlite-with-gcov__SX7mj8r",
+                            "regex-log__bQD7NVL",
+                            "fix-code-vulnerability__tFcRf4e",
+                            "build-cython-ext__PYBAzkf",
+                            "log-summary-date-ranges__K3ZMfSg",
+                            "configure-git-webserver__uoSBBXi"
+                        ],
+                        "0.0": [
+                            "polyglot-c-py__dYzYVu7",
+                            "qemu-startup__nVbBmg8",
+                            "qemu-alpine-ssh__MMtufbj"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "qemu-startup__nVbBmg8"
+                    ]
+                }
+            }
+        }
+    }
+}

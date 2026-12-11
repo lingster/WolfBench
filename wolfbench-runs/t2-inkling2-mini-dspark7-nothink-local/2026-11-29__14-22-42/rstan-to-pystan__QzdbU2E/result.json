@@ -1,0 +1,164 @@
+{
+    "id": "55e6e92e-50b1-4769-96a2-2af52ebcec51",
+    "task_name": "rstan-to-pystan",
+    "trial_name": "rstan-to-pystan__QzdbU2E",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42/rstan-to-pystan__QzdbU2E",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "rstan-to-pystan"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "1404a5a663c5ad348382a3374bf1ac11e28c2d10de5af6630ddd5ab69ff8f2e3",
+    "config": {
+        "task": {
+            "path": "rstan-to-pystan",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "rstan-to-pystan__QzdbU2E",
+        "trials_dir": "jobs/t2-inkling2-mini-dspark7-nothink-local/2026-11-29__14-22-42",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/3090-vllm-inkling2-mini-dspark7",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8081/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 229376,
+                    "max_input_tokens": 221184,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                },
+                "llm_kwargs": {
+                    "extra_body": {
+                        "chat_template_kwargs": {
+                            "reasoning_effort": "none"
+                        }
+                    }
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "670c4295-dd16-4ab1-914a-38e5d74062be"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "3090-vllm-inkling2-mini-dspark7",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 801659,
+        "n_cache_tokens": 766400,
+        "n_output_tokens": 17735,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 43,
+            "api_request_times_msec": [
+                788.2609367370605,
+                1905.3730964660645,
+                1075.5629539489746,
+                1500.5338191986084,
+                822.2160339355469,
+                764.9760246276855,
+                3543.9255237579346,
+                927.8709888458252,
+                901.0748863220215,
+                1181.6413402557373,
+                2117.154121398926,
+                817.5783157348633,
+                6366.927623748779,
+                1323.2810497283936,
+                1407.721757888794,
+                1078.3729553222656,
+                1034.3618392944336,
+                865.7550811767578,
+                1040.842056274414,
+                1118.4751987457275,
+                1462.8520011901855,
+                584.4340324401855,
+                1373.8455772399902,
+                6284.043073654175,
+                1234.130859375,
+                6647.4928855896,
+                4827.1801471710205,
+                1985.9204292297363,
+                1241.3995265960693,
+                842.6547050476074,
+                1171.7259883880615,
+                572.1781253814697,
+                497.97630310058594,
+                1845.3102111816406,
+                5517.431259155273,
+                6469.807147979736,
+                2903.095006942749,
+                514.0547752380371,
+                490.2939796447754,
+                463.3057117462158,
+                2369.34232711792,
+                1047.2259521484375,
+                1214.010238647461
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-01T05:01:07.485252Z",
+    "finished_at": "2026-12-01T05:22:48.904987Z",
+    "environment_setup": {
+        "started_at": "2026-12-01T05:01:07.487236Z",
+        "finished_at": "2026-12-01T05:01:17.745091Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-01T05:01:17.745097Z",
+        "finished_at": "2026-12-01T05:01:25.217003Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-01T05:01:25.217030Z",
+        "finished_at": "2026-12-01T05:22:02.306035Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-01T05:22:02.306081Z",
+        "finished_at": "2026-12-01T05:22:37.079466Z"
+    }
+}
