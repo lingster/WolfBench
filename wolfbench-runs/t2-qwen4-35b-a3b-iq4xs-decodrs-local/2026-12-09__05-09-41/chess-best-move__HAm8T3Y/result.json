@@ -1,0 +1,149 @@
+{
+    "id": "7e6fe8fc-5d52-47c2-9299-d8dedbd11176",
+    "task_name": "chess-best-move",
+    "trial_name": "chess-best-move__HAm8T3Y",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-qwen4-35b-a3b-iq4xs-decodrs-local/2026-12-09__05-09-41/chess-best-move__HAm8T3Y",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "chess-best-move"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "a31d482d846322d57f0e3ee3c56d4ff2171fe39908dadd8092d036f17114fbef",
+    "config": {
+        "task": {
+            "path": "chess-best-move",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "chess-best-move__HAm8T3Y",
+        "trials_dir": "jobs/t2-qwen4-35b-a3b-iq4xs-decodrs-local/2026-12-09__05-09-41",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/qwen4-35b-a3b-ud-iq4xs-decodrs",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8080/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 65536,
+                    "max_input_tokens": 57344,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "a006b7db-8231-4d24-904b-210f20594fd5"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "qwen4-35b-a3b-ud-iq4xs-decodrs",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 845835,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 50851,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 35,
+            "api_request_times_msec": [
+                1080.845594406128,
+                1126.3859272003174,
+                1498.7304210662842,
+                3741.2421703338623,
+                5467.5047397613525,
+                11174.286127090454,
+                9819.952964782715,
+                7144.856691360474,
+                5365.386247634888,
+                5249.112606048584,
+                11844.502449035645,
+                7447.638988494873,
+                13689.435720443726,
+                9850.15606880188,
+                14911.275863647461,
+                12455.111265182495,
+                10876.981735229492,
+                26637.53056526184,
+                21217.05436706543,
+                18317.065000534058,
+                10981.122255325317,
+                10633.893728256226,
+                12239.341735839844,
+                21657.19485282898,
+                16225.479364395142,
+                25948.367595672607,
+                31262.367248535156,
+                15915.065288543701,
+                14104.74705696106,
+                40491.25623703003,
+                29218.86658668518,
+                15690.85693359375,
+                26830.322265625,
+                27164.48402404785,
+                20313.077211380005
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-09T20:38:07.611988Z",
+    "finished_at": "2026-12-09T20:57:49.388493Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T20:38:07.613216Z",
+        "finished_at": "2026-12-09T20:38:37.242975Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-09T20:38:37.242983Z",
+        "finished_at": "2026-12-09T20:38:51.858817Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-09T20:38:51.858842Z",
+        "finished_at": "2026-12-09T20:57:12.063621Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-09T20:57:12.063667Z",
+        "finished_at": "2026-12-09T20:57:38.329401Z"
+    }
+}

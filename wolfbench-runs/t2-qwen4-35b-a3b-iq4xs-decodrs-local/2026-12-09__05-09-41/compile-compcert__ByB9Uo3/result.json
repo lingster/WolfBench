@@ -1,0 +1,184 @@
+{
+    "id": "25bb4544-c896-416b-8d13-7ba33d34437e",
+    "task_name": "compile-compcert",
+    "trial_name": "compile-compcert__ByB9Uo3",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-qwen4-35b-a3b-iq4xs-decodrs-local/2026-12-09__05-09-41/compile-compcert__ByB9Uo3",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "compile-compcert"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "3c434d30e5ba4180232b09188d6f1e8e15a8e8e8f748fe479175757384a8d39e",
+    "config": {
+        "task": {
+            "path": "compile-compcert",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "compile-compcert__ByB9Uo3",
+        "trials_dir": "jobs/t2-qwen4-35b-a3b-iq4xs-decodrs-local/2026-12-09__05-09-41",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/qwen4-35b-a3b-ud-iq4xs-decodrs",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8080/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 65536,
+                    "max_input_tokens": 57344,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "a006b7db-8231-4d24-904b-210f20594fd5"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "qwen4-35b-a3b-ud-iq4xs-decodrs",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 1400085,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 59487,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 65,
+            "api_request_times_msec": [
+                1473.191738128662,
+                13084.735631942749,
+                5696.601390838623,
+                997.5783824920654,
+                998.4431266784668,
+                1739.0484809875488,
+                2170.9487438201904,
+                3084.460973739624,
+                2882.7857971191406,
+                2631.7343711853027,
+                11324.719429016113,
+                6912.279367446899,
+                3372.3433017730713,
+                7442.160129547119,
+                7140.823602676392,
+                5236.070394515991,
+                13466.431379318237,
+                8154.391288757324,
+                17782.718658447266,
+                7538.003206253052,
+                9241.048097610474,
+                7062.668323516846,
+                14335.744857788086,
+                18648.053407669067,
+                15348.366260528564,
+                11296.288013458252,
+                7368.0243492126465,
+                8678.759098052979,
+                8456.4049243927,
+                8890.851736068726,
+                7848.747491836548,
+                7948.057174682617,
+                8364.665031433105,
+                7923.204183578491,
+                7774.016618728638,
+                8447.5998878479,
+                7711.483001708984,
+                7968.591213226318,
+                8976.274728775024,
+                8802.286624908447,
+                9702.920913696289,
+                9435.850620269775,
+                18034.0793132782,
+                9541.016817092896,
+                9048.285007476807,
+                9957.245111465454,
+                10379.715919494629,
+                10244.059801101685,
+                16955.951690673828,
+                14106.004476547241,
+                13155.19118309021,
+                20001.78337097168,
+                30076.805591583252,
+                16477.598428726196,
+                24660.04180908203,
+                12794.126510620117,
+                11523.566961288452,
+                13197.946786880493,
+                19275.97188949585,
+                23873.43978881836,
+                27700.29616355896,
+                20729.273319244385,
+                20719.690322875977,
+                16221.089124679565,
+                21584.76448059082
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": {
+        "exception_type": "AgentTimeoutError",
+        "exception_message": "Agent execution timed out after 3600.0 seconds",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py\", line 507, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/terminus_2.py\", line 1580, in run\n    await self._run_agent_loop(\n    ...<4 lines>...\n    )\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/terminus_2.py\", line 1397, in _run_agent_loop\n    timeout_occurred, terminal_output = await self._execute_commands(\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n    ...<2 lines>...\n    )\n    ^\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/terminus_2.py\", line 1214, in _execute_commands\n    await session.send_keys(\n    ...<3 lines>...\n    )\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/tmux_session.py\", line 638, in send_keys\n    await self._send_non_blocking_keys(\n    ...<2 lines>...\n    )\n  File \"/home/ling/workarea/harbor/src/harbor/agents/terminus_2/tmux_session.py\", line 598, in _send_non_blocking_keys\n    await asyncio.sleep(min_timeout_sec - elapsed_time_sec)\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py\", line 718, in sleep\n    return await future\n           ^^^^^^^^^^^^\nasyncio.exceptions.CancelledError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ling/workarea/harbor/src/harbor/trial/trial.py\", line 261, in _execute_agent\n    await asyncio.wait_for(\n    ...<6 lines>...\n    )\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/tasks.py\", line 506, in wait_for\n    async with timeouts.timeout(timeout):\n               ~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/home/ling/.local/share/uv/python/cpython-3.13-linux-x86_64-gnu/lib/python3.13/asyncio/timeouts.py\", line 116, in __aexit__\n    raise TimeoutError from exc_val\nTimeoutError\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/home/ling/workarea/harbor/src/harbor/trial/trial.py\", line 485, in run\n    await self._execute_agent()\n  File \"/home/ling/workarea/harbor/src/harbor/trial/trial.py\", line 270, in _execute_agent\n    raise AgentTimeoutError(\n        f\"Agent execution timed out after {self._agent_timeout_sec} seconds\"\n    ) from e\nharbor.trial.trial.AgentTimeoutError: Agent execution timed out after 3600.0 seconds\n",
+        "occurred_at": "2026-12-10T00:09:37.733634"
+    },
+    "started_at": "2026-12-09T23:09:16.103129Z",
+    "finished_at": "2026-12-10T00:09:58.551917Z",
+    "environment_setup": {
+        "started_at": "2026-12-09T23:09:16.104866Z",
+        "finished_at": "2026-12-09T23:09:22.201296Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-09T23:09:22.201303Z",
+        "finished_at": "2026-12-09T23:09:37.713462Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-09T23:09:37.713494Z",
+        "finished_at": "2026-12-10T00:09:37.732511Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-10T00:09:37.734596Z",
+        "finished_at": "2026-12-10T00:09:46.766034Z"
+    }
+}

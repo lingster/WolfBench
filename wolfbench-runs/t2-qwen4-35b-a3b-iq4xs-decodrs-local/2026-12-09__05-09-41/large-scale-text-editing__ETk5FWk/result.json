@@ -1,0 +1,130 @@
+{
+    "id": "bea3ff81-5267-4a73-bc82-4704f82e9f6f",
+    "task_name": "large-scale-text-editing",
+    "trial_name": "large-scale-text-editing__ETk5FWk",
+    "trial_uri": "file:///home/ling/workarea/harbor/jobs/t2-qwen4-35b-a3b-iq4xs-decodrs-local/2026-12-09__05-09-41/large-scale-text-editing__ETk5FWk",
+    "task_id": {
+        "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+        "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+        "path": "large-scale-text-editing"
+    },
+    "source": "terminal-bench",
+    "task_checksum": "c7e5e082f251c7c83d53f7b645d97ab3152cc5fffe42d88ff9cce5c62c35ce16",
+    "config": {
+        "task": {
+            "path": "large-scale-text-editing",
+            "git_url": "https://github.com/laude-institute/terminal-bench-2.git",
+            "git_commit_id": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+            "overwrite": false,
+            "download_dir": null,
+            "source": "terminal-bench"
+        },
+        "trial_name": "large-scale-text-editing__ETk5FWk",
+        "trials_dir": "jobs/t2-qwen4-35b-a3b-iq4xs-decodrs-local/2026-12-09__05-09-41",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openai/qwen4-35b-a3b-ud-iq4xs-decodrs",
+            "override_timeout_sec": 3600.0,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {
+                "api_base": "http://127.0.0.1:8080/v1",
+                "temperature": 0.7,
+                "model_info": {
+                    "max_tokens": 65536,
+                    "max_input_tokens": 57344,
+                    "max_output_tokens": 8192,
+                    "input_cost_per_token": 0.0,
+                    "output_cost_per_token": 0.0
+                }
+            },
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "a006b7db-8231-4d24-904b-210f20594fd5"
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "qwen4-35b-a3b-ud-iq4xs-decodrs",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 104568,
+        "n_cache_tokens": 0,
+        "n_output_tokens": 34726,
+        "cost_usd": null,
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 16,
+            "api_request_times_msec": [
+                1221.4066982269287,
+                2073.5275745391846,
+                2512.629985809326,
+                26706.728219985962,
+                45055.48644065857,
+                9516.480922698975,
+                24805.3936958313,
+                5244.910001754761,
+                11010.630130767822,
+                25124.104261398315,
+                9284.281969070435,
+                7029.810667037964,
+                12544.96455192566,
+                6868.019342422485,
+                5449.496269226074,
+                8447.051525115967
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-12-11T04:48:47.289489Z",
+    "finished_at": "2026-12-11T05:01:18.362160Z",
+    "environment_setup": {
+        "started_at": "2026-12-11T04:48:47.291310Z",
+        "finished_at": "2026-12-11T04:48:59.239498Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-11T04:48:59.239505Z",
+        "finished_at": "2026-12-11T04:49:10.008391Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-11T04:49:10.008418Z",
+        "finished_at": "2026-12-11T05:00:01.174366Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-11T05:00:01.174408Z",
+        "finished_at": "2026-12-11T05:01:07.550885Z"
+    }
+}
